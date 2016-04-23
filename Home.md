@@ -1,6 +1,3 @@
-ackage pkg4th.lecture;
-
-
 public  abstract class Lecture 
 
 {  
